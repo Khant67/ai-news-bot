@@ -2,7 +2,7 @@
 [1/3] Шинэ мэдээ шалгаж байна...
 [WARN] VentureBeat AI татаж чадсангүй: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
       8 мэдээнээс 5 нь шинэ
-[2/3] Нийтлэх мэдээ: Anthropic denies that Claude is ‘trained to sabotage work’
+[2/3] Нийтлэх мэдээ: AI lip-reading tech cuts ambiguity and misinterpretation
 [WARN] Gemini gemini-omni-1.2-flash алдаа 429: {
   "error": {
     "code": 429,
