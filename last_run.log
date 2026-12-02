@@ -2,8 +2,7 @@
 [1/3] Шинэ мэдээ шалгаж байна...
 [WARN] VentureBeat AI татаж чадсангүй: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
       18 мэдээнээс 18 нь шинэ
-[2/3] Нийтлэх мэдээ: Forget the hyperbole. Here's what Anthropic's encryption paper really 
-[INFO] Бичлэг олдлоо: https://www.youtube.com/watch?v=Z0GFRcFm-aY
+[2/3] Нийтлэх мэдээ: Instagram bans ‘unlabeled realistic AI content’ from recommendations
 [WARN] Gemini gemini-omni-1.2-flash алдаа 429: {
   "error": {
     "code": 429,
