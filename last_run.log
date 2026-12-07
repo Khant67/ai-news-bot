@@ -1,7 +1,7 @@
 [INFO] Горим: breaking
 [1/3] Шинэ мэдээ шалгаж байна...
 [WARN] VentureBeat AI татаж чадсангүй: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
-      17 мэдээнээс 17 нь шинэ
+      14 мэдээнээс 14 нь шинэ
 [2/3] Нийтлэх мэдээ: Vibe-coding startup Anything shuts down its AI app builder a year afte
 [WARN] Gemini gemini-omni-1.2-flash алдаа 429: {
   "error": {
