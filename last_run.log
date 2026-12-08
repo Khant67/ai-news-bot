@@ -1,8 +1,8 @@
 [INFO] Горим: breaking
 [1/3] Шинэ мэдээ шалгаж байна...
 [WARN] VentureBeat AI татаж чадсангүй: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
-      16 мэдээнээс 16 нь шинэ
-[2/3] Нийтлэх мэдээ: Tidal is getting rid of 29 million AI songs nobody asked for
+      18 мэдээнээс 18 нь шинэ
+[2/3] Нийтлэх мэдээ: Instinct and DoorDash team up for agent-led deliveries
 [WARN] Gemini gemini-omni-1.2-flash алдаа 429: {
   "error": {
     "code": 429,
