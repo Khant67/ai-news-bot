@@ -1,9 +1,8 @@
 [INFO] Горим: breaking
 [1/3] Шинэ мэдээ шалгаж байна...
 [WARN] VentureBeat AI татаж чадсангүй: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
-      18 мэдээнээс 18 нь шинэ
-[2/3] Нийтлэх мэдээ: Inventor rides DIY electric hoverboard over city and through river can
-[INFO] Бичлэг олдлоо: https://www.youtube.com/watch?v=TUphy1PYYyk
+      11 мэдээнээс 11 нь шинэ
+[2/3] Нийтлэх мэдээ: Doctors are getting paid $500 an hour to create AI clones of themselve
 [WARN] Gemini gemini-omni-1.2-flash алдаа 429: {
   "error": {
     "code": 429,
