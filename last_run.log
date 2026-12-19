@@ -11,14 +11,6 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[WARN] Gemini gemini-flash-lite-latest алдаа 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
 [3/3] Суваг руу илгээж байна...
 [WARN] HTML илгээлт алдаа: {"ok":false,"error_code":401,"description":"Unauthorized"} — plain text-ээр оролдож байна
 Traceback (most recent call last):
