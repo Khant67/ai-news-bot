@@ -2,7 +2,7 @@
 [1/3] Шинэ мэдээ шалгаж байна...
 [WARN] VentureBeat AI татаж чадсангүй: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
       18 мэдээнээс 18 нь шинэ
-[2/3] Нийтлэх мэдээ: Friend’s AI pendant now does errands — for a whopping $999 a month
+[2/3] Нийтлэх мэдээ: Cloudflare's Responsible AI page stops saying they don't train LLMs on
 [WARN] Gemini gemini-omni-1.2-flash алдаа 429: {
   "error": {
     "code": 429,
