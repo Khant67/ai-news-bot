@@ -1,10 +1,8 @@
 [INFO] Горим: breaking
 [1/3] Шинэ мэдээ шалгаж байна...
 [WARN] VentureBeat AI татаж чадсангүй: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
-[WARN] Hacker News (AI hits) татаж чадсангүй: HTTPSConnectionPool(host='hnrss.org', port=443): Read timed out. (read timeout=30)
-      12 мэдээнээс 12 нь шинэ
-[2/3] Нийтлэх мэдээ: Robots can now pinpoint their location without GPS – just by looking a
-[INFO] Бичлэг олдлоо: https://www.youtube.com/watch?v=fHjxCZ3rgqE
+      18 мэдээнээс 18 нь шинэ
+[2/3] Нийтлэх мэдээ: Nvidia’s biggest startup bets since 2023, from AI labs to robots
 [WARN] Gemini gemini-omni-1.2-flash алдаа 429: {
   "error": {
     "code": 429,
